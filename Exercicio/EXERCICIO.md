@@ -3,7 +3,7 @@
 ## Instruções
 
 - Monitorar uso de disco
-- Listar usu ́arios logados
+- Listar usuários logados
 - Atualizar sistema
 - Criar menu interativo
 - Verificar site online
